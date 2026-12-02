@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7fafa">
+  <meta name="description" content="Crie sua conta grátis na PearPay e comece a receber via Pix hoje. Integração rápida, taxa simples e saque imediato.">
+  <title>Criar conta — PearPay</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fustat:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html"><span class="brand-mark"><img src="img/pear.webp" alt=""></span><span>Pear<span class="brand-accent">Pay</span></span></a>
+      <nav aria-label="Menu principal">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="manifesto.html">Nosso manifesto</a></li>
+          <li><a href="briefing.html">Briefing do projeto</a></li>
+        </ul>
+        <a class="nav-cta current" href="comecar-agora.html" aria-current="page">Criar conta <img src="img/arrow-right.svg" alt="" width="12" height="12"></a>
+        <button class="theme-toggle" type="button" aria-label="Modo escuro" aria-pressed="false" title="Ativar modo escuro">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="form-card">
+        <h1>Comece a receber via Pix hoje</h1>
+        <p>Integração gratuita e instantânea. Preencha seus dados para criar sua credencial de produção. Todos os campos marcados com * são obrigatórios.</p>
+
+        <form action="#" method="post">
+          <div class="field">
+            <label for="name">Nome completo *</label>
+            <input type="text" id="name" name="name" placeholder="Ex.: João da Silva" minlength="3" required>
+          </div>
+          <div class="field">
+            <label for="email">E-mail corporativo *</label>
+            <input type="email" id="email" name="email" placeholder="exemplo@empresa.com" required>
+          </div>
+          <div class="field">
+            <label for="password">Senha *</label>
+            <input type="password" id="password" name="password" minlength="8" required>
+            <p class="hint" id="password-hint">Mínimo de 8 caracteres.</p>
+          </div>
+          <div class="field">
+            <label for="document">CPF ou CNPJ *</label>
+            <input type="text" id="document" name="document" placeholder="000.000.000-00" pattern="\d{3}\.?\d{3}\.?\d{3}-?\d{2}|\d{2}\.?\d{3}\.?\d{3}/?\d{4}-?\d{2}" title="Digite um CPF (000.000.000-00) ou CNPJ (00.000.000/0000-00)" required>
+            <p class="hint" id="document-hint">CPF com 11 dígitos ou CNPJ com 14 dígitos, com ou sem pontuação.</p>
+          </div>
+          <div class="field">
+            <label for="company">Nome da empresa</label>
+            <input type="text" id="company" name="company" placeholder="Minha Startup Ltda.">
+          </div>
+          <div class="field">
+            <label for="phone">Telefone para contato</label>
+            <input type="tel" id="phone" name="phone" placeholder="(11) 91234-5678" title="Digite um telefone com DDD, por exemplo (11) 91234-5678">
+          </div>
+          <p class="checkbox">
+            <input type="checkbox" id="terms" name="terms" required>
+            <label for="terms">Li e concordo com os Termos de Uso e a Política de Privacidade da PearPay. *</label>
+          </p>
+          <button class="btn btn-primary" type="submit">Criar conta grátis <img src="img/arrow-right.svg" alt="" width="12" height="12"></button>
+        </form>
+      </div>
+    </section>
+
+    <section>
+      <p class="eyebrow">Taxa simples de apenas 0,99% por Pix</p>
+      <h2>A melhor experiência de Checkout em 3 passos simples</h2>
+      <p class="lead">Nossa API de Pix foi desenhada para desenvolvedores e negócios que buscam simplicidade extrema e estabilidade.</p>
+      <ol class="steps">
+        <li><strong>Obtenha suas chaves de API.</strong> Acesse o dashboard logo após o cadastro e gere suas credenciais gratuitas de Sandbox ou Produção.</li>
+        <li><strong>Integre com poucas linhas de código.</strong> Use nossos SDKs oficiais ou integre direto via HTTP. Nosso payload de criação de Pix é o mais enxuto do mercado.</li>
+        <li><strong>Receba confirmações via Webhook.</strong> Sempre que um cliente pagar o Pix, notificamos seu sistema na hora, com segurança criptográfica.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Por que confiar na PearPay</h2>
+      <ul class="card-list card-list-3">
+        <li class="card card-inline"><img class="icon" src="img/zap.svg" alt="" width="22" height="22"> <strong>Ativação instantânea</strong></li>
+        <li class="card card-inline"><img class="icon" src="img/shield-check.svg" alt="" width="22" height="22"> <strong>Sem taxa de adesão ou mensalidade</strong></li>
+        <li class="card card-inline"><img class="icon" src="img/banknote.svg" alt="" width="22" height="22"> <strong>Saque Pix imediato para seu banco</strong></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-about">
+          <a class="brand" href="index.html"><span class="brand-mark"><img src="img/pear.webp" alt=""></span><span>Pear<span class="brand-accent">Pay</span></span></a>
+          <p>A tecnologia de pagamentos que respeita o tempo do desenvolvedor e o caixa das empresas.</p>
+        </div>
+        <div class="footer-links">
+          <div>
+            <h2>Navegação</h2>
+            <ul>
+              <li><a href="index.html">Página inicial</a></li>
+              <li><a href="manifesto.html">Nosso manifesto</a></li>
+              <li><a href="comecar-agora.html">Criar conta grátis</a></li>
+              <li><a href="briefing.html">Briefing do projeto</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Saiba mais</h2>
+            <ul>
+              <li><a href="https://www.bcb.gov.br/estabilidadefinanceira/pix" target="_blank" rel="noopener noreferrer">Como funciona o Pix, pelo Banco Central (abre em nova aba)</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 PearPay. Todos os direitos reservados.</p>
+        <p>Projeto acadêmico de Web Design.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

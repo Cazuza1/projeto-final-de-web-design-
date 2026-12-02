@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7fafa">
+  <meta name="description" content="Briefing do redesign do site institucional da PearPay: objetivos, público-alvo, diretrizes de design, cronograma e galeria de telas.">
+  <title>Briefing do projeto — PearPay</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fustat:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html"><span class="brand-mark"><img src="img/pear.webp" alt=""></span><span>Pear<span class="brand-accent">Pay</span></span></a>
+      <nav aria-label="Menu principal">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="manifesto.html">Nosso manifesto</a></li>
+          <li><a class="current" href="briefing.html" aria-current="page">Briefing do projeto</a></li>
+        </ul>
+        <a class="nav-cta" href="comecar-agora.html">Criar conta <img src="img/arrow-right.svg" alt="" width="12" height="12"></a>
+        <button class="theme-toggle" type="button" aria-label="Modo escuro" aria-pressed="false" title="Ativar modo escuro">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <p class="eyebrow">Documento de alinhamento · Em andamento · Agosto 2026</p>
+      <h1>Briefing do Projeto</h1>
+      <p class="lead">PearPay — Redesign do site institucional.</p>
+      <article class="note">
+        <h2>Visão geral do projeto</h2>
+        <p>A PearPay é uma infraestrutura de pagamentos feita para devs, IA agents e micro-SaaS. O objetivo deste projeto é redesenhar o site institucional para comunicar melhor a proposta de valor, atrair desenvolvedores e aumentar conversões.</p>
+      </article>
+    </section>
+
+    <section>
+      <h2>Objetivos principais</h2>
+      <ol class="steps">
+        <li>Comunicar a simplicidade da integração (6 linhas de código).</li>
+        <li>Aumentar a taxa de conversão da landing page principal.</li>
+        <li>Modernizar a identidade visual mantendo o branding verde autêntico.</li>
+        <li>Criar páginas de produto claras, modulares e extremamente objetivas.</li>
+        <li>Melhorar significativamente a experiência de navegação mobile.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Público-alvo</h2>
+      <ul class="card-list">
+        <li class="card">
+          <img class="icon" src="img/code.svg" alt="" width="20" height="20">
+          <h3>Desenvolvedores</h3>
+          <p>Devs indie e de startups que buscam integração rápida de pagamentos.</p>
+        </li>
+        <li class="card">
+          <img class="icon" src="img/database.svg" alt="" width="20" height="20">
+          <h3>Micro-SaaS</h3>
+          <p>Fundadores solo que precisam monetizar seus produtos sem complexidade.</p>
+        </li>
+        <li class="card">
+          <img class="icon" src="img/cpu.svg" alt="" width="20" height="20">
+          <h3>IA Agents</h3>
+          <p>Criadores de agentes de IA que precisam cobrar por uso de forma fluida.</p>
+        </li>
+        <li class="card">
+          <img class="icon" src="img/user.svg" alt="" width="20" height="20">
+          <h3>Freelancers</h3>
+          <p>Profissionais autônomos que querem receber pagamentos de forma profissional.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Diretrizes de design</h2>
+      <h3>Cores do projeto</h3>
+      <dl class="swatches">
+        <dt><span class="swatch swatch-green"></span>Verde (green/500 · #66C73D)</dt>
+        <dd>Cor da marca, usada em destaques, CTAs e sucesso.</dd>
+        <dt><span class="swatch swatch-navy"></span>Navy (navy/700 · #38546E)</dt>
+        <dd>Cor primária de texto e base da identidade.</dd>
+        <dt><span class="swatch swatch-gray"></span>Cinza claro (gray/100 · #F0F2F5)</dt>
+        <dd>Suporte para planos de fundo e cards.</dd>
+        <dt><span class="swatch swatch-dark"></span>Grafite (gray/900 · #1A1F29)</dt>
+        <dd>Seções escuras, rodapé e blocos de código.</dd>
+      </dl>
+      <h3>Tipografia e estilo</h3>
+      <dl class="swatches">
+        <dt>Títulos</dt>
+        <dd>Plus Jakarta Sans — display, editorial e confiável.</dd>
+        <dt>Texto</dt>
+        <dd>Fustat — sans-serif limpa, com ótima legibilidade técnica.</dd>
+        <dt>Estilo</dt>
+        <dd>Limpo, minimalista e focado no desenvolvedor.</dd>
+        <dt>Tom de voz</dt>
+        <dd>Altamente técnico, mas amigável.</dd>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Cronograma estimado</h2>
+      <div class="table-wrap">
+      <table>
+        <caption>Cronograma do redesign em 12 semanas, com entregas e status de cada etapa</caption>
+        <thead>
+          <tr>
+            <th scope="col">Semanas</th>
+            <th scope="col">Etapa</th>
+            <th scope="col">Entregas</th>
+            <th scope="col">Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">1–2</th>
+            <td>Pesquisa e briefing</td>
+            <td>Mapeamento de benchmarks e consolidação do roteiro criativo.</td>
+            <td class="status-done">Concluído</td>
+          </tr>
+          <tr>
+            <th scope="row">3–4</th>
+            <td>Wireframes e estrutura</td>
+            <td>Arquitetura de informação e definição do fluxo de leitura.</td>
+            <td>Em andamento</td>
+          </tr>
+          <tr>
+            <th scope="row">5–6</th>
+            <td>Design visual</td>
+            <td>Interface de alta fidelidade e sistema de componentes reutilizáveis.</td>
+            <td>Pendente</td>
+          </tr>
+          <tr>
+            <th scope="row">7–8</th>
+            <td>Protótipo interativo e testes</td>
+            <td>Refinamento de interações e testes com usuários.</td>
+            <td>Pendente</td>
+          </tr>
+          <tr>
+            <th scope="row">9–10</th>
+            <td>Desenvolvimento front-end</td>
+            <td>Codificação limpa e semântica com foco em SEO e performance.</td>
+            <td>Pendente</td>
+          </tr>
+          <tr>
+            <th scope="row">11–12</th>
+            <td>Lançamento e monitoramento</td>
+            <td>Publicação das páginas e início do ciclo de conversão e analytics.</td>
+            <td>Pendente</td>
+          </tr>
+        </tbody>
+      </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>Galeria de telas do redesign</h2>
+      <p>Telas criadas no Figma que deram origem a este site.</p>
+      <ul class="gallery">
+        <li>
+          <figure>
+            <img src="img/tela-hero.png" alt="Tela da seção principal: título “API Simples. Integração Grátis”, botões “Começar agora” e “Nosso manifesto” e três cards de recursos: Rápido, Seguro e Pagamentos via Pix." width="1200" height="675" loading="lazy">
+            <figcaption>Hero Section — primeira versão da página inicial.</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="img/tela-landing.png" alt="Landing page com menu no topo, título à esquerda, editor de código escuro à direita mostrando uma chamada createPixPayment e, abaixo, quatro cards de vantagens." width="1181" height="1200" loading="lazy">
+            <figcaption>Landing page — versão com exemplo de código da API.</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="img/tela-comecar-agora.png" alt="Tela de cadastro com formulário de nome, e-mail, senha, CPF ou CNPJ e empresa à esquerda, e à direita os três passos para começar e um bloco de código." width="1078" height="1200" loading="lazy">
+            <figcaption>Começar agora — cadastro e passos de integração.</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="img/tela-manifesto.png" alt="Página do manifesto com título sobre não precisar de um exército de engenheiros, quatro cards de pilares, seção “Quem somos” com ilustração do Pix e chamada final para criar conta." width="587" height="1200" loading="lazy">
+            <figcaption>Nosso manifesto — pilares e história da marca.</figcaption>
+          </figure>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <div class="note">
+        <h2><img src="img/info.svg" alt="" width="20" height="20"> Notas adicionais</h2>
+        <p>Todas as páginas devem ser responsivas. Priorizar performance máxima (Lighthouse acima de 95) e acessibilidade WCAG AA. Todo o conteúdo textual é disponibilizado em português (BR).</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-about">
+          <a class="brand" href="index.html"><span class="brand-mark"><img src="img/pear.webp" alt=""></span><span>Pear<span class="brand-accent">Pay</span></span></a>
+          <p>A tecnologia de pagamentos que respeita o tempo do desenvolvedor e o caixa das empresas.</p>
+        </div>
+        <div class="footer-links">
+          <div>
+            <h2>Navegação</h2>
+            <ul>
+              <li><a href="index.html">Página inicial</a></li>
+              <li><a href="manifesto.html">Nosso manifesto</a></li>
+              <li><a href="comecar-agora.html">Criar conta grátis</a></li>
+              <li><a href="briefing.html">Briefing do projeto</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Saiba mais</h2>
+            <ul>
+              <li><a href="https://www.bcb.gov.br/estabilidadefinanceira/pix" target="_blank" rel="noopener noreferrer">Como funciona o Pix, pelo Banco Central (abre em nova aba)</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 PearPay. Todos os direitos reservados.</p>
+        <p>Projeto acadêmico de Web Design.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
