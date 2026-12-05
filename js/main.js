@@ -1,6 +1,6 @@
 /* =========================================================
    PearPay — interações
-   Tema claro/escuro, reveal no scroll e dropdown
+   Tema claro/escuro, reveal no scroll, dropdown e formulário
    ========================================================= */
 "use strict";
 
@@ -128,6 +128,100 @@ function initDropdown() {
   });
 }
 
+/* ---------- Formulário de cadastro ---------- */
+
+/* Cada regra devolve a mensagem de erro, ou "" quando o campo é válido */
+const rules = {
+  name: (value) => (value.length < 3 ? "Digite seu nome com pelo menos 3 letras." : ""),
+  email: (value, field) =>
+    !value.includes("@") || !field.validity.valid ? "Digite um e-mail válido, com @." : "",
+  password: (value) =>
+    value.trim().length < 8 ? "A senha precisa de pelo menos 8 caracteres." : "",
+  "password-confirm": (value, field) =>
+    value === "" || value !== field.form.elements.password.value ? "As senhas não são iguais." : "",
+  document: (value, field) =>
+    value === "" || field.validity.patternMismatch ? "Digite um CPF ou CNPJ válido." : "",
+  company: () => "",
+  phone: (value, field) =>
+    field.validity.patternMismatch ? "Digite o telefone com DDD." : "",
+  segment: (value) => (value === "" ? "Selecione um segmento." : ""),
+  integration: (value) => (value === "" ? "Escolha uma forma de integração." : ""),
+  message: (value) =>
+    value !== "" && value.length < 10 ? "Escreva pelo menos 10 caracteres." : "",
+  terms: (value, field) => (field.checked ? "" : "É preciso aceitar os termos."),
+};
+
+/* Mostra o erro perto do campo e destaca o campo inválido */
+function setError(form, name, message) {
+  form.querySelector(`#${name}-error`).textContent = message;
+  form.querySelectorAll(`[name="${name}"]`).forEach((field) => {
+    field.classList.toggle("is-invalid", message !== "");
+    field.setAttribute("aria-invalid", String(message !== ""));
+  });
+}
+
+function validateField(form, name) {
+  const field = form.elements[name];
+  /* Remove espaços nas pontas (exceto em senhas) */
+  if (field.matches?.('input:not([type="checkbox"], [type="password"]), textarea')) {
+    field.value = field.value.trim();
+  }
+
+  const message = rules[name](field.value, field);
+  setError(form, name, message);
+  return message === "";
+}
+
+function clearErrors(form) {
+  Object.keys(rules).forEach((name) => setError(form, name, ""));
+}
+
+function initForm() {
+  const form = document.querySelector("#signup-form");
+  if (!form) {
+    return;
+  }
+
+  const success = form.querySelector(".success");
+
+  /* Troca os balões do navegador pelas mensagens na tela */
+  form.noValidate = true;
+
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    success.textContent = "";
+
+    const invalid = Object.keys(rules).filter((name) => !validateField(form, name));
+    if (invalid.length) {
+      form.querySelector(".is-invalid").focus();
+      return;
+    }
+
+    form.reset();
+    success.textContent = "Cadastro validado com sucesso! Este é um site demonstrativo, nenhum dado foi enviado.";
+  });
+
+  /* Confirma antes de limpar */
+  form.querySelector('[type="reset"]').addEventListener("click", (event) => {
+    if (!window.confirm("Deseja limpar todos os campos do formulário?")) {
+      event.preventDefault();
+    }
+  });
+
+  form.addEventListener("reset", () => {
+    clearErrors(form);
+    success.textContent = "";
+  });
+
+  form.addEventListener("input", (event) => {
+    if (rules[event.target.name]) {
+      setError(form, event.target.name, "");
+    }
+    success.textContent = "";
+  });
+}
+
 initTheme();
 initReveal();
 initDropdown();
+initForm();
