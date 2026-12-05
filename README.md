@@ -10,30 +10,33 @@ Site institucional fictício da **PearPay**, uma fintech de integração Pix par
 | Nosso manifesto | `manifesto.html` | Manifesto da marca, princípios e chamada final |
 | Briefing do projeto | `briefing.html` | Visão geral, objetivos, público-alvo, design, cronograma e galeria de telas |
 | Criar conta | `comecar-agora.html` | Passos de onboarding, formulário demonstrativo e selos de confiança |
+| Perguntas frequentes | `faq.html` | Dúvidas sobre taxas e integração |
 
 ## Recursos implementados
 
-- **Layout com Flexbox** em header, hero, cards, listas, rodapé e formulários.
-- **Responsividade** com breakpoints em 900px, 860px, 720px e 520px (menu empilhado e grids em coluna no mobile).
+- **Layout com Flexbox** em header, rodapé e formulários, e **CSS Grid** nos cards e na galeria.
+- **Responsividade** com breakpoints em 860px, 720px e 520px (menu empilhado no mobile) e grids com `auto-fit`.
 - **Modo escuro** via atributo `data-theme` no `<html>` e variáveis CSS, com botão no cabeçalho de todas as páginas.
   - A preferência é salva em `localStorage`, com fallback para `window.name` quando o armazenamento não está disponível.
   - Respeita também a preferência do sistema (`prefers-color-scheme`) na primeira visita.
 - **Animações**: entrada do hero em CSS e efeito de *reveal* ao rolar implementado com `IntersectionObserver`.
-- **Acessibilidade**: HTML semântico, `aria-*` nos controles, estados de foco visíveis, textos alternativos e contraste ajustado (Lighthouse: 100 em acessibilidade).
+- **Interações em JavaScript**: confirmação antes de limpar o formulário (`confirm`), dropdown que fecha ao clicar fora ou com Esc, animações via `classList` e validação no envio com mensagens junto aos campos.
+- **Acessibilidade**: HTML semântico, `aria-*` nos controles, estados de foco visíveis, textos alternativos e contraste ajustado.
 - **Sem dependências de terceiros** além das fontes do Google Fonts.
 
 ## Estrutura
 
 ```
-projeto-heitor-guilherme/
+projeto2wd-heitor-guilherme/
 ├── index.html
 ├── manifesto.html
 ├── briefing.html
 ├── comecar-agora.html
+├── faq.html
 ├── css/
 │   └── style.css        # tokens, layout, tema claro/escuro, responsividade
 ├── js/
-│   └── main.js          # troca e persistência de tema + reveal no scroll
+│   └── main.js          # tema, reveal, dropdown e formulário
 └── img/
     ├── pear.webp        # logo
     ├── *.svg            # ícones da interface
@@ -70,6 +73,6 @@ O site fica disponível em `https://<usuario>.github.io/<repositorio>/`.
 
 ## Observações
 
-- O formulário de cadastro é **demonstrativo** (`action="#"`), sem backend.
+- O formulário de cadastro é **demonstrativo** (`action="#"`), sem backend: o JavaScript valida os dados e mostra a mensagem de sucesso sem enviá-los.
 - O modo escuro depende de JavaScript; sem JS o site permanece no tema claro.
 - Projeto acadêmico: a marca, os textos e os dados apresentados são fictícios.

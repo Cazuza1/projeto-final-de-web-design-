@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fustat:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
-  <script src="js/main.js"></script>
+  <script src="js/main.js" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -20,7 +20,13 @@
         <ul>
           <li><a class="current" href="index.html" aria-current="page">Início</a></li>
           <li><a href="manifesto.html">Nosso manifesto</a></li>
-          <li><a href="briefing.html">Briefing do projeto</a></li>
+          <li class="dropdown">
+            <button class="dropdown-toggle" type="button" aria-expanded="false" aria-controls="more-menu">Mais <span aria-hidden="true">▾</span></button>
+            <ul class="dropdown-menu" id="more-menu">
+              <li><a href="briefing.html">Briefing do projeto</a></li>
+              <li><a href="faq.html">Perguntas frequentes</a></li>
+            </ul>
+          </li>
         </ul>
         <a class="nav-cta" href="comecar-agora.html">Criar conta <img src="img/arrow-right.svg" alt="" width="12" height="12"></a>
         <button class="theme-toggle" type="button" aria-label="Modo escuro" aria-pressed="false" title="Ativar modo escuro">
@@ -86,6 +92,7 @@
               <li><a href="manifesto.html">Nosso manifesto</a></li>
               <li><a href="comecar-agora.html">Criar conta grátis</a></li>
               <li><a href="briefing.html">Briefing do projeto</a></li>
+              <li><a href="faq.html">Perguntas frequentes</a></li>
             </ul>
           </div>
           <div>
