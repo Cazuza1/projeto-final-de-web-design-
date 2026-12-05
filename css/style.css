@@ -560,8 +560,8 @@ main > section {
    6. Cards, passos e galeria (flexbox)
    --------------------------------------------------------- */
 .card-list {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
   gap: 24px;
   margin: 24px 0 0;
   padding: 0;
@@ -569,7 +569,6 @@ main > section {
 }
 
 .card {
-  flex: 1 1 calc(50% - 12px);
   min-width: 0;
   padding: 24px;
   background-color: var(--color-surface);
@@ -609,10 +608,8 @@ main > section {
   color: var(--color-text);
 }
 
-@media (min-width: 900px) {
-  .card-list-3 > .card {
-    flex-basis: calc(33.333% - 16px);
-  }
+.card-list-3 {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
 }
 
 /* Numeração dos pilares (manifesto) */
@@ -715,8 +712,8 @@ ol.card-list > .card::before {
 
 /* Galeria */
 .gallery {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
   gap: 24px;
   margin: 24px 0 0;
   padding: 0;
@@ -724,7 +721,6 @@ ol.card-list > .card::before {
 }
 
 .gallery li {
-  flex: 1 1 calc(50% - 12px);
   min-width: 0;
 }
 
@@ -1114,11 +1110,6 @@ form .btn {
 
   .nav-cta {
     padding: 10px 18px;
-  }
-
-  .card-list > .card,
-  .gallery li {
-    flex-basis: 100%;
   }
 
   .footer-top {
