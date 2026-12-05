@@ -59,6 +59,7 @@
   --color-shadow-strong: rgba(31, 56, 84, 0.18);
   --color-header-bg: rgba(255, 255, 255, 0.82);
   --color-placeholder: #626978;
+  --color-error: #b3261e;
   --color-scrollbar: var(--color-gray-300);
 
   --font-heading: "Plus Jakarta Sans", sans-serif;
@@ -117,6 +118,7 @@
   --color-shadow-strong: rgba(0, 0, 0, 0.55);
   --color-header-bg: rgba(11, 16, 22, 0.82);
   --color-placeholder: #8a95a5;
+  --color-error: #ff8a80;
   --color-scrollbar: #33414f;
 
   scrollbar-color: var(--color-scrollbar) var(--color-bg);
@@ -572,6 +574,7 @@ main > section {
   background-color: var(--color-surface);
   border: 1.5px solid var(--color-text);
   border-radius: var(--radius-pill);
+  cursor: pointer;
   box-shadow: 0 1px 2px var(--color-shadow);
   transition: background-color var(--transition), color var(--transition),
     border-color var(--transition), transform var(--transition),
@@ -933,6 +936,21 @@ tbody tr:hover {
   flex-direction: column;
 }
 
+fieldset {
+  min-width: 0;
+  margin: 0 0 24px;
+  padding: 20px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+legend {
+  padding: 0 8px;
+  color: var(--color-text);
+  font-family: var(--font-heading);
+  font-weight: 700;
+}
+
 .field {
   margin-bottom: 20px;
 }
@@ -945,7 +963,9 @@ tbody tr:hover {
   font-weight: 600;
 }
 
-.field input {
+.field input,
+.field select,
+.field textarea {
   width: 100%;
   padding: 14px 16px;
   font-family: var(--font-body);
@@ -958,31 +978,92 @@ tbody tr:hover {
     background-color 0.3s ease, color 0.3s ease;
 }
 
-.field input::placeholder {
+.field textarea {
+  resize: vertical;
+}
+
+.field input::placeholder,
+.field textarea::placeholder {
   color: var(--color-placeholder);
   opacity: 1;
 }
 
-.field input:hover {
+.field input:hover,
+.field select:hover,
+.field textarea:hover {
   border-color: var(--color-navy-500);
 }
 
-.field input:focus {
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
   outline: none;
   border-color: var(--color-brand);
   box-shadow: 0 0 0 4px var(--color-accent-soft);
 }
 
-.hint {
+.field input:invalid:not(:placeholder-shown),
+.field textarea:invalid:not(:placeholder-shown),
+.field select:user-invalid,
+.field .is-invalid,
+.field .is-invalid:focus,
+.checkbox .is-invalid,
+.choices .is-invalid {
+  border-color: var(--color-error);
+  outline: 1px solid var(--color-error);
+}
+
+.hint,
+.error {
+  margin: 6px 0 0;
   font-size: var(--text-xsmall);
   line-height: var(--leading-xsmall);
+}
+
+.error {
+  color: var(--color-error);
+  font-weight: 700;
+}
+
+.error:empty,
+.success:empty {
+  display: none;
+}
+
+.success {
+  padding: 12px 16px;
+  background-color: var(--color-accent-soft);
+  color: var(--color-on-accent-soft);
+  border-radius: var(--radius-sm);
+  font-weight: 700;
+}
+
+.choices {
+  margin-bottom: 20px;
+}
+
+.choices label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 0;
+  color: var(--color-text);
+}
+
+.choices input,
+.checkbox input {
+  flex: 0 0 auto;
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  accent-color: var(--color-brand);
 }
 
 .checkbox {
   display: flex;
   align-items: flex-start;
   gap: 10px;
-  margin: 4px 0 20px;
+  margin-top: 4px;
 }
 
 .checkbox label {
@@ -990,17 +1071,11 @@ tbody tr:hover {
   font-size: var(--text-small);
 }
 
-.checkbox input {
-  flex: 0 0 auto;
-  width: 18px;
-  height: 18px;
-  margin: 2px 0 0;
-  accent-color: var(--color-brand);
-}
-
-form .btn {
-  align-self: flex-start;
-  margin-top: 8px;
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
 }
 
 /* ---------------------------------------------------------
@@ -1218,7 +1293,15 @@ form .btn {
   }
 
   .form-card {
-    padding: 24px 20px;
+    padding: 24px 16px;
+  }
+
+  fieldset {
+    padding: 16px 12px;
+  }
+
+  .form-actions {
+    flex-direction: column;
   }
 
   .steps li {
