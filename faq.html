@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7fafa">
+  <meta name="description" content="Respostas sobre taxas, formas de integração e cadastro na PearPay.">
+  <title>Perguntas frequentes — PearPay</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fustat:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html"><span class="brand-mark"><img src="img/pear.webp" alt=""></span><span>Pear<span class="brand-accent">Pay</span></span></a>
+      <nav aria-label="Menu principal">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="manifesto.html">Nosso manifesto</a></li>
+          <li class="dropdown">
+            <button class="dropdown-toggle" type="button" aria-expanded="false" aria-controls="more-menu">Mais <span aria-hidden="true">▾</span></button>
+            <ul class="dropdown-menu" id="more-menu">
+              <li><a href="briefing.html">Briefing do projeto</a></li>
+              <li><a class="current" href="faq.html" aria-current="page">Perguntas frequentes</a></li>
+            </ul>
+          </li>
+        </ul>
+        <a class="nav-cta" href="comecar-agora.html">Criar conta <img src="img/arrow-right.svg" alt="" width="12" height="12"></a>
+        <button class="theme-toggle" type="button" aria-label="Modo escuro" aria-pressed="false" title="Ativar modo escuro">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Tire suas dúvidas</p>
+      <h1>Perguntas frequentes</h1>
+      <p class="lead">O essencial sobre taxas, integração e cadastro na PearPay.</p>
+    </section>
+
+    <section>
+      <h2>Taxas e recebimento</h2>
+      <dl class="faq">
+        <dt>Quanto custa cada transação?</dt>
+        <dd>A taxa é de 0,99% por Pix.</dd>
+        <dt>Existe taxa de adesão ou mensalidade?</dt>
+        <dd>Não. A integração é gratuita.</dd>
+        <dt>Quando posso sacar o dinheiro?</dt>
+        <dd>O saque via Pix para o seu banco é imediato.</dd>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Integração</h2>
+      <dl class="faq">
+        <dt>Quais formas de cobrança estão disponíveis?</dt>
+        <dd>Link de pagamentos, Checkout e API PearPay.</dd>
+        <dt>Como sei que um pagamento foi confirmado?</dt>
+        <dd>Seu sistema é notificado por Webhook assim que o cliente paga.</dd>
+      </dl>
+      <p><a href="comecar-agora.html">Criar minha conta na PearPay</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-about">
+          <a class="brand" href="index.html"><span class="brand-mark"><img src="img/pear.webp" alt=""></span><span>Pear<span class="brand-accent">Pay</span></span></a>
+          <p>A tecnologia de pagamentos que respeita o tempo do desenvolvedor e o caixa das empresas.</p>
+        </div>
+        <div class="footer-links">
+          <div>
+            <h2>Navegação</h2>
+            <ul>
+              <li><a href="index.html">Página inicial</a></li>
+              <li><a href="manifesto.html">Nosso manifesto</a></li>
+              <li><a href="comecar-agora.html">Criar conta grátis</a></li>
+              <li><a href="briefing.html">Briefing do projeto</a></li>
+              <li><a href="faq.html">Perguntas frequentes</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Saiba mais</h2>
+            <ul>
+              <li><a href="https://www.bcb.gov.br/estabilidadefinanceira/pix" target="_blank" rel="noopener noreferrer">Como funciona o Pix, pelo Banco Central (abre em nova aba)</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 PearPay. Todos os direitos reservados.</p>
+        <p>Projeto acadêmico de Web Design.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

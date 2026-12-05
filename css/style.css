@@ -292,7 +292,8 @@ img {
   margin: 0;
 }
 
-.site-header nav ul a {
+.site-header nav ul a,
+.dropdown-toggle {
   position: relative;
   display: inline-flex;
   align-items: center;
@@ -304,6 +305,47 @@ img {
   color: var(--color-text);
   text-decoration: none;
   transition: color var(--transition), background-color var(--transition);
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown-toggle {
+  gap: 4px;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.dropdown-toggle:hover {
+  color: var(--color-brand-text);
+}
+
+.site-header nav .dropdown-menu {
+  position: absolute;
+  z-index: 10;
+  top: calc(100% + 4px);
+  right: 0;
+  flex-direction: column;
+  align-items: stretch;
+  min-width: 210px;
+  padding: 8px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: 0 18px 36px -20px var(--color-shadow-strong);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-8px);
+  transition: opacity var(--transition), transform var(--transition),
+    visibility var(--transition);
+}
+
+.site-header nav .dropdown-menu.is-open {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
 }
 
 .site-header nav ul a::after {
@@ -821,13 +863,15 @@ tbody tr:hover {
 /* ---------------------------------------------------------
    8. Cores, notas e formulário
    --------------------------------------------------------- */
-.swatches dt {
+.swatches dt,
+.faq dt {
   margin-top: 16px;
   color: var(--color-text);
   font-weight: 700;
 }
 
-.swatches dd {
+.swatches dd,
+.faq dd {
   margin-left: 0;
 }
 
@@ -1084,7 +1128,8 @@ form .btn {
    11. Responsividade
    --------------------------------------------------------- */
 @media (max-width: 860px) {
-  .site-header nav ul a {
+  .site-header nav ul a,
+  .dropdown-toggle {
     padding: 7px 9px;
   }
 
@@ -1105,7 +1150,7 @@ form .btn {
     margin-left: 0;
   }
 
-  .site-header nav ul {
+  .site-header nav > ul {
     order: 2;
     flex: 1 1 100%;
     justify-content: center;
@@ -1152,7 +1197,8 @@ form .btn {
     font-size: 0.8125rem;
   }
 
-  .site-header nav ul a {
+  .site-header nav ul a,
+  .dropdown-toggle {
     padding: 6px;
     font-size: 0.8125rem;
   }
